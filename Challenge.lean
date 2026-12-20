@@ -27,6 +27,7 @@ noncomputable section
 
 namespace HellyCapacity
 
+section
 variable {α β α' β' : Type*} [Fintype α] [Fintype β] [Fintype α'] [Fintype β']
 
 
@@ -108,6 +109,9 @@ def root (u : ℕ → ℕ) (n : ℕ) : ℝ := (u n : ℝ) ^ ((n : ℝ)⁻¹)
 /-- The capacity `sup_{N ≥ 1} u_N^{1/N}`. -/
 def capacity (u : ℕ → ℕ) : ℝ := ⨆ n : ℕ, root u (n + 1)
 
+end
+
+section
 open Filter Topology
 variable {X Y : Type*} [Fintype X] [Fintype Y]
 
@@ -128,9 +132,16 @@ theorem clutter_equivalence [Nonempty X] (hK : NoEmptyRow K) {S : Finset X}
     Tendsto (fun N : ℕ => (mN (clRel K S) N : ℝ) ^ ((N : ℝ)⁻¹)) atTop (𝓝 (CH K)) ∧
     Tendsto (fun N : ℕ => (tN (clRel K S) N : ℝ) ^ ((N : ℝ)⁻¹)) atTop (𝓝 (CH K)) := by sorry
 
+end
+
+open Nat
+variable {α β : Type*} [Fintype α] [Fintype β]
+
 theorem lemma_1_1 {R : α → β → Prop} (hR : ClutterReduced R) {k : ℕ} {r : Fin k → α}
     {c : Fin k → β} (hT : IsLowerTriangular R r c) (m : Fin k → ℕ) :
     (∑ i, m i)! / ∏ i, (m i)! ≤ hNum (tensorPow R (∑ i, m i)) := by sorry
+
+variable {X Y : Type*} [Fintype X] [Fintype Y] {K : X → Y → Prop}
 
 theorem theorem_1_quantitative (hK0 : NoEmptyRow K) (hK : ClutterReduced K) {L k : ℕ}
     {rr : Fin k → (Fin L → X)} {cc : Fin k → (Fin L → Y)}
