@@ -1,0 +1,59 @@
+version: "v0.4"
+project:
+  name: "Helly capacity of finite relations"
+  description: "For a finite relation with nonempty rows, the exponential growth rate of the largest inclusion-minimal column cover under tensor powers equals the induced-matching and triangular-template rates after keeping one representative of each minimal row neighbourhood. The proof completes a type class to a minimal cover and gives a finite multinomial lower bound."
+  authors: ["John Tripodo"]
+  responsible_maintainers: ["John Tripodo"]
+  license: "Apache-2.0"
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05C69", "05C50", "05C65"]
+sources:
+  - title: "Universal points in the asymptotic spectrum of tensors"
+    id: "https://doi.org/10.1090/jams/996"
+    authors: ["Matthias Christandl", "Péter Vrana", "Jeroen Zuiddam"]
+    relationship: "background"
+  - title: "On the asymptotic nonnegative rank of matrices and its applications in information theory"
+    id: "arXiv:2308.07187"
+    relationship: "background"
+  - title: "Upper k-tuple total domination in graphs"
+    id: "arXiv:1603.02428"
+    relationship: "background"
+related_formalizations: []
+status:
+  scope: "Finite relations, nonempty row type and no empty rows for the capacity identity. The finite bounds use a row clutter."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+automation:
+  methods:
+    - method: "agent"
+      models: []
+      framework: "AI-assisted development and Lean formalization"
+      tool_setup: "Lean 4.36.0 with pinned Mathlib and exact Python checks."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "managed cloud workspace"
+  spend_usd: "not tracked"
+  notes: "Primarily AI-generated text and proofs under human direction. No human proof verification claimed."
+fidelity:
+  divergences: "The quantitative comparison is stated directly for a reduced relation. The general cover identity and convergence apply to any choice of representatives. The examples are outside the three Comparator targets."
+review:
+  status: "AI proof and exposition checks and Lean replay. No human proof review claimed."
+  reviewers: []
+alignment:
+  namespace: "HellyCapacity"
+  statements:
+    - source: "Capacity law and convergence"
+      lean: "HellyCapacity.clutter_equivalence"
+      module: "Solution"
+      status: "proved"
+    - source: "Multinomial lower bound for arbitrary quotas"
+      lean: "HellyCapacity.lemma_1_1"
+      module: "Solution"
+      status: "proved"
+    - source: "Quantitative bounds from a tensor-power template"
+      lean: "HellyCapacity.theorem_1_quantitative"
+      module: "Solution"
+      status: "proved"

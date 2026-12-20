@@ -1,0 +1,11 @@
+module
+public import HellyCapacity
+public import HellyArbitraryFitCapacity
+public import HellyRookShrikhandeApplication
+public import HellyCubelikeSix
+public import HellyCubelikeTen
+public import HellyCubelikeWalsh
+public import HellyDihedralCapacity
+#print axioms HellyCapacity.clutter_equivalence
+#print axioms HellyCapacity.lemma_1_1
+#print axioms HellyCapacity.theorem_1_quantitative

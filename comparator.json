@@ -1,0 +1,37 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "HellyCapacity.clutter_equivalence",
+    "HellyCapacity.lemma_1_1",
+    "HellyCapacity.theorem_1_quantitative"
+  ],
+  "definition_names": [
+    "HellyCapacity.IsCover",
+    "HellyCapacity.IsMinimalCover",
+    "HellyCapacity.IsInducedMatching",
+    "HellyCapacity.IsLowerTriangular",
+    "HellyCapacity.hNum",
+    "HellyCapacity.mNum",
+    "HellyCapacity.tNum",
+    "HellyCapacity.NoEmptyRow",
+    "HellyCapacity.ClutterReduced",
+    "HellyCapacity.tensorPow",
+    "HellyCapacity.hN",
+    "HellyCapacity.mN",
+    "HellyCapacity.tN",
+    "HellyCapacity.nbhd",
+    "HellyCapacity.IsMinRow",
+    "HellyCapacity.clRel",
+    "HellyCapacity.root",
+    "HellyCapacity.capacity",
+    "HellyCapacity.CH",
+    "HellyCapacity.MM",
+    "HellyCapacity.TT"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
