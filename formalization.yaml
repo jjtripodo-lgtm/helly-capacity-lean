@@ -9,6 +9,11 @@ classification:
   arxiv: ["math.CO"]
   msc2020: ["05C69", "05C50", "05C65"]
 sources:
+  - title: "Helly capacity of finite relations: completing triangular templates to minimal covers"
+    authors: ["John Tripodo"]
+    type: "paper"
+    relationship: "formalizes"
+    note: "Companion manuscript, December 2026. The compared results are the general capacity law and its finite lower bounds."
   - title: "Universal points in the asymptotic spectrum of tensors"
     id: "https://doi.org/10.1090/jams/996"
     authors: ["Matthias Christandl", "Péter Vrana", "Jeroen Zuiddam"]
